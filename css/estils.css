@@ -1119,11 +1119,12 @@ footer>*  {
 .form-container h2 { margin-top: 24px; }
 .certamen-form { display: grid; gap: 18px; margin-top: 32px; padding: clamp(18px,4vw,36px); background: white; border-radius: 16px; }
 .form-field { display: grid; gap: 8px; font-weight: 600; }
-.form-field input, .form-field textarea { width: 100%; box-sizing: border-box; border: 1px solid #a9a9a9; border-radius: 7px; padding: 12px; font: inherit; color: #15171c; background: white; }
-.form-field input:focus, .form-field textarea:focus { outline: 3px solid #d7a531; outline-offset: 1px; }
+.form-field input, .form-field textarea, .form-field select { width: 100%; box-sizing: border-box; border: 1px solid #a9a9a9; border-radius: 7px; padding: 12px; font: inherit; color: #15171c; background: white; }
+.form-field input:focus, .form-field textarea:focus, .form-field select:focus { outline: 3px solid #d7a531; outline-offset: 1px; }
 .form-check { display: flex; align-items: flex-start; gap: 12px; font-size: .95rem; }
 .form-check input { flex: 0 0 auto; width: 18px; height: 18px; margin-top: 3px; }
 .form-hint, .form-status { font-size: .9rem; }
+.form-field .form-hint { font-weight: 400; }
 .form-status:not(:empty) { padding: 14px; border-left: 4px solid #b42020; background: #fff0f0; }
 .registration-notice { background: white; border-left: 5px solid #b42020; padding: 24px; margin-top: 28px; border-radius: 8px; }
 /* hidden ha de prevaldre fins i tot si altres regles assignen display. */

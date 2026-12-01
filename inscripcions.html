@@ -134,6 +134,43 @@
       </span>
 <input name="conductor" required="" type="text"/>
 </label>
+<!-- Proposta de concert (base 8 de les bases): obra obligada, resta del repertori i durades. -->
+<h2 data-f="concertProposal">
+      Proposta de concert
+     </h2>
+<p class="form-hint" data-f="concertProposalIntro">
+      Segons la base 8, el programa ha d’incloure una de les obres obligades i no pot superar els 45 minuts, incloses les pauses.
+     </p>
+<label class="form-field">
+<span data-f="mandatoryWork">
+       Obra obligada escollida
+      </span>
+<select name="mandatoryWork" required="">
+<option value="" data-f="chooseWork">Tria una obra</option>
+<option>Paul Huber – Evocazioni</option>
+<option>Kenneth Hesketh – Vranjanka</option>
+<option>Cindy McTee – Timepiece</option>
+<option>Andrés Álvarez – Eguzkilore</option>
+<option>Vicent Ortiz – Un deber de amor</option>
+<option>Ramón Ramos – En un vasto dominio</option>
+<option>José M. Fayos – Multaqa</option>
+</select>
+</label>
+<label class="form-field">
+<span data-f="programme">
+       Programa complet en ordre d’interpretació
+      </span>
+<span class="form-hint" data-f="programmeHint">
+       Per a cada obra, indica el títol, el compositor i la durada aproximada (també de l’obra obligada), i les pauses previstes.
+      </span>
+<textarea name="programme" required="" rows="6"></textarea>
+</label>
+<label class="form-field">
+<span data-f="totalDuration">
+       Durada total aproximada, incloses les pauses (minuts)
+      </span>
+<input min="1" max="45" name="totalDuration" required="" type="number"/>
+</label>
 <h2 data-f="contactPerson">
       Persona de contacte
      </h2>
