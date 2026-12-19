@@ -1,41 +1,41 @@
 // Informació de l'edició 2027 compartida per la portada i participació.
-// La data de tancament és el 31/12/2026 a les 12:00, hora local.
+// La data de tancament és el 20/01/2027 a les 12:00, hora local (prorrogada; inicialment, 31/12/2026).
 const edition2027Texts = {
   "ca": [
     "XIX CERTAMEN · 2027",
     "10 i 11 d’abril de 2027 · Casa de la Cultura de la Sénia",
-    "Inscripcions: del 19 d’octubre al 31 de desembre de 2026 (12.00 h)",
+    "Termini prorrogat: inscripcions fins al 20 de gener de 2027 (12.00 h)",
     "Descarrega les bases del Certamen ↓"
   ],
   "es": [
     "XIX CERTAMEN · 2027",
     "10 y 11 de abril de 2027 · Casa de la Cultura de la Sénia",
-    "Inscripciones: del 19 de octubre al 31 de diciembre de 2026 (12:00 h)",
+    "Plazo ampliado: inscripciones hasta el 20 de enero de 2027 (12:00 h)",
     "Descargar las bases del Certamen ↓"
   ],
   "gl": [
     "XIX CERTAME · 2027",
     "10 e 11 de abril de 2027 · Casa da Cultura de la Sénia",
-    "Inscricións: do 19 de outubro ao 31 de decembro de 2026 (12:00 h)",
+    "Prazo ampliado: inscricións ata o 20 de xaneiro de 2027 (12:00 h)",
     "Descargar as bases do Certame ↓"
   ],
   "pt": [
     "XIX CERTAME · 2027",
     "10 e 11 de abril de 2027 · Casa da Cultura de la Sénia",
-    "Inscrições: de 19 de outubro a 31 de dezembro de 2026 (12h00)",
+    "Prazo prorrogado: inscrições até 20 de janeiro de 2027 (12h00)",
     "Descarregar o regulamento do Certame ↓"
   ],
   "en": [
     "19TH COMPETITION · 2027",
     "10–11 April 2027 · Casa de la Cultura, La Sénia",
-    "Registration: 19 October – 31 December 2026 (12:00 noon)",
+    "Deadline extended: registration open until 20 January 2027 (12:00 noon)",
     "Download the Competition Rules ↓"
   ]
 };
 function updateEdition2027(lang) {
   const labels = edition2027Texts[lang] || edition2027Texts.ca;
   document.querySelectorAll('[data-edition-2027]').forEach(element => {
-    const index = Number(element.dataset.edition2027);
+    const index = Number(element.getAttribute('data-edition-2027'));
     if (labels[index]) element.textContent = labels[index];
   });
 }
