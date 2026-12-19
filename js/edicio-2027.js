@@ -1,34 +1,34 @@
 // Informació de l'edició 2027 compartida per la portada i participació.
-// La data de tancament és el 20/01/2027 a les 12:00, hora local (prorrogada; inicialment, 31/12/2026).
+// La data de tancament és el 20/01/2027 a les 23:59, hora local (prorrogada; inicialment, 31/12/2026).
 const edition2027Texts = {
   "ca": [
     "XIX CERTAMEN · 2027",
     "10 i 11 d’abril de 2027 · Casa de la Cultura de la Sénia",
-    "Termini prorrogat: inscripcions fins al 20 de gener de 2027 (12.00 h)",
+    "Termini prorrogat: inscripcions fins al 20 de gener de 2027 (23.59 h)",
     "Descarrega les bases del Certamen ↓"
   ],
   "es": [
     "XIX CERTAMEN · 2027",
     "10 y 11 de abril de 2027 · Casa de la Cultura de la Sénia",
-    "Plazo ampliado: inscripciones hasta el 20 de enero de 2027 (12:00 h)",
+    "Plazo ampliado: inscripciones hasta el 20 de enero de 2027 (23:59 h)",
     "Descargar las bases del Certamen ↓"
   ],
   "gl": [
     "XIX CERTAME · 2027",
     "10 e 11 de abril de 2027 · Casa da Cultura de la Sénia",
-    "Prazo ampliado: inscricións ata o 20 de xaneiro de 2027 (12:00 h)",
+    "Prazo ampliado: inscricións ata o 20 de xaneiro de 2027 (23:59 h)",
     "Descargar as bases do Certame ↓"
   ],
   "pt": [
     "XIX CERTAME · 2027",
     "10 e 11 de abril de 2027 · Casa da Cultura de la Sénia",
-    "Prazo prorrogado: inscrições até 20 de janeiro de 2027 (12h00)",
+    "Prazo prorrogado: inscrições até 20 de janeiro de 2027 (23h59)",
     "Descarregar o regulamento do Certame ↓"
   ],
   "en": [
     "19TH COMPETITION · 2027",
     "10–11 April 2027 · Casa de la Cultura, La Sénia",
-    "Deadline extended: registration open until 20 January 2027 (12:00 noon)",
+    "Deadline extended: registration open until 20 January 2027 (11:59 pm)",
     "Download the Competition Rules ↓"
   ]
 };
