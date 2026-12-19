@@ -25,7 +25,7 @@ function canviaIdioma(idioma) {
 const inscripcio = document.querySelector('#registration-form');
 // Control de termini en hora de la Sénia (Europe/Madrid). També requereix endpoint configurat.
 const ara = Date.now();
-const dinsTermini = ara >= Date.parse('2026-10-19T00:00:00+02:00') && ara < Date.parse('2026-12-31T12:00:00+01:00');
+const dinsTermini = ara >= Date.parse('2026-10-19T00:00:00+02:00') && ara < Date.parse('2027-01-20T12:00:00+01:00');
 
 // Mode de proves: permet veure el formulari en local.
 // Cal mantenir-lo a false en producció.

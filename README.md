@@ -68,7 +68,7 @@ Fitxers comuns a totes les pàgines:
 Els formularis de contacte i d'inscripció envien les dades a dos scripts de Google Apps Script, configurats a `CONFIG` dins `js/formularis.js`:
 
 - `contacteEndpoint` i `inscripcionsEndpoint`: URL de cada script.
-- `inscripcionsObertes`: posa-ho a `false` per tancar les inscripcions. A més, el formulari només es mostra dins del termini definit a `dinsTermini` (ara, del 19/10/2026 al 31/12/2026 a les 12.00 h).
+- `inscripcionsObertes`: posa-ho a `false` per tancar les inscripcions. A més, el formulari només es mostra dins del termini definit a `dinsTermini` (ara, del 19/10/2026 al 20/01/2027 a les 12.00 h).
 
 ## Provar en local
 
